@@ -20,3 +20,6 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     with:
       min_test_coverage_percent: 100
+      allowed_imports: |
+        # Tests in whatsappdalgo use the dalgo in-memory adapter as a fake store.
+        github.com/bots-go-framework/bots-fw-whatsapp-dalgo/whatsappdalgo github.com/dal-go/dalgo/adapters/dalgo2memory
